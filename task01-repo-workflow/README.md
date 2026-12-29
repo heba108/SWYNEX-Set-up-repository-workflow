@@ -50,7 +50,7 @@ Git (branches, server-side hook), Bash, Python 3 (standard library only), Graphv
 6. Run the rejection tests; `main` stays unchanged.
 
 ## GitHub protection
-A ruleset on main requires a pull request. A direct push succeeded before the ruleset was in place and was rejected afterwards (evidence/github-protection.png). The data validation hook runs only in the local demo, not on GitHub.
+A ruleset on main requires a pull request. A direct push succeeded before the ruleset was in place and was rejected afterwards (evidence/github-protection.log). The data validation hook runs only in the local demo, not on GitHub.
 
 ## GitHub protection
-A ruleset on main requires a pull request. A direct push succeeded before the ruleset was in place and was rejected afterwards (evidence/github-protection.png). The data validation hook runs only in the local demo, not on GitHub.
+A ruleset on main requires a pull request. A direct push succeeded before the ruleset was in place and was rejected afterwards (evidence/github-protection.log). The data validation hook runs only in the local demo, not on GitHub.
