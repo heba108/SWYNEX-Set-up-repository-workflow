@@ -1,0 +1,21 @@
+* 9d18169 Revert "Merge feature/negative-duration"
+*   729e038 Merge feature/negative-duration
+|\  
+| * 200729f Synthetic negative duration
+|/  
+* 943a97a Revert "Merge feature/missing-value"
+*   5f5437b Merge feature/missing-value
+|\  
+| * bf1057b Synthetic missing value
+|/  
+| *   59e3bd8 Release feature/add-record
+| |\  
+| |/  
+|/|   
+* |   cd9b366 Merge feature/add-record
+|\ \  
+| |/  
+|/|   
+| * c10071f Add synthetic record
+|/  
+* 39ccb79 Initial baseline

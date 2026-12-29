@@ -1,0 +1,4 @@
+remote: REJECTED: force push to main        
+To C:/Users/Admin/AppData/Local/Temp/tmp.CHBTqMkE26/remote.git
+ ! [remote rejected] main -> main (pre-receive hook declined)
+error: failed to push some refs to 'C:/Users/Admin/AppData/Local/Temp/tmp.CHBTqMkE26/remote.git'

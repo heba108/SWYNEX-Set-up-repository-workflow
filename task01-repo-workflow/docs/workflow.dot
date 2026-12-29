@@ -1,0 +1,4 @@
+digraph G { rankdir=LR; node [shape=box, style=rounded, fontname="Helvetica"]; edge [fontname="Helvetica", fontsize=10];
+ F [label="feature/*\nmake change"]; D [label="develop\nintegrate"]; H [label="pre-receive hook\nhistory rules + validate.py", shape=diamond];
+ M [label="main\nprotected release"]; X [label="Rejected\nmain unchanged"];
+ F -> D [label="merge --no-ff"]; D -> H [label="release merge, push"]; H -> M [label="all pass"]; H -> X [label="any fail"]; X -> F [label="fix or revert"]; }

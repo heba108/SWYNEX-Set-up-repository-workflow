@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,ACCEPTED,ACCEPTED,PASS,evidence/T01.log
+T02,Missing or empty input,REJECTED,REJECTED,PASS,evidence/T02.log
+T03,Constraint violation,REJECTED,REJECTED,PASS,evidence/T03.log
+T04,Direct commit to main,REJECTED,REJECTED,PASS,evidence/T04.log
+T05,Force push to main,REJECTED,REJECTED,PASS,evidence/T05.log

@@ -1,0 +1,5 @@
+T01 expected=ACCEPTED observed=ACCEPTED PASS
+T02 expected=REJECTED observed=REJECTED PASS
+T03 expected=REJECTED observed=REJECTED PASS
+T04 expected=REJECTED observed=REJECTED PASS
+T05 expected=REJECTED observed=REJECTED PASS

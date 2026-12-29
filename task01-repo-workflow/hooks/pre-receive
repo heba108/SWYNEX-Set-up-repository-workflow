@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Server-side protection for main.
+zero=0000000000000000000000000000000000000000
+deny() { echo "REJECTED: $1"; exit 1; }
+while read -r old new ref; do
+  [ "$ref" = refs/heads/main ] || continue
+  [ "$new" = $zero ] && deny "main cannot be deleted"
+  src=$new
+  if [ "$old" != $zero ]; then
+    git merge-base --is-ancestor "$old" "$new" || deny "force push to main"
+    parents=($(git rev-list --parents -n1 "$new"))
+    [ ${#parents[@]} -eq 3 ] && [ "${parents[1]}" = "$old" ] || deny "release must be one merge commit, not a direct commit"
+    [ "${parents[2]}" = "$(git rev-parse -q --verify refs/heads/develop)" ] || deny "only develop can be released"
+    [ "$(git rev-parse "$new^{tree}")" = "$(git rev-parse "${parents[2]}^{tree}")" ] || deny "release differs from develop"
+    src=$old   # use the already-released validator, so a change cannot approve itself
+  fi
+  tmp=$(mktemp -d)
+  git show "$src:scripts/validate.py" > "$tmp/v.py" && git show "$new:data/working.csv" > "$tmp/d.csv" || deny "required file missing"
+  python "$tmp/v.py" "$tmp/d.csv" || deny "validation failed"
+  rm -rf "$tmp"
+  echo "ACCEPTED: main updated"
+done
