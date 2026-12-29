@@ -1,0 +1,8 @@
+remote: error: GH013: Repository rule violations found for refs/heads/main.        
+remote: Review all repository rules at https://github.com/heba108/SWYNEX-Set-up-repository-workflow/rules?ref=refs%2Fheads%2Fmain        
+remote: 
+remote: - Changes must be made through a pull request.        
+remote: 
+To https://github.com/heba108/SWYNEX-Set-up-repository-workflow.git
+ ! [remote rejected] a242b30ab010ad7a68754c90ca48a1d5d3e17691 -> main (push declined due to repository rule violations)
+error: failed to push some refs to 'https://github.com/heba108/SWYNEX-Set-up-repository-workflow.git'

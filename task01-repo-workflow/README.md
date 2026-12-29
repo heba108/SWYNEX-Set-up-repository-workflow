@@ -48,3 +48,9 @@ Git (branches, server-side hook), Bash, Python 3 (standard library only), Graphv
 4. Merge into `develop`, then release to `main` with one merge commit; the hook validates it.
 5. The released result is shown in `data/released_output.csv` (25 records, 1 synthetic).
 6. Run the rejection tests; `main` stays unchanged.
+
+## GitHub protection
+A ruleset on main requires a pull request. A direct push succeeded before the ruleset was in place and was rejected afterwards (evidence/github-protection.log). The data validation hook runs only in the local demo, not on GitHub.
+
+## GitHub protection
+A ruleset on main requires a pull request. A direct push succeeded before the ruleset was in place and was rejected afterwards (evidence/github-protection.log). The data validation hook runs only in the local demo, not on GitHub.
